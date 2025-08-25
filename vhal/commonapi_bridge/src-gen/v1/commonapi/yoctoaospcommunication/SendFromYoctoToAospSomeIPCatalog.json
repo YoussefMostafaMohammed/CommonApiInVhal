@@ -1,0 +1,8 @@
+{
+    "commonapi.yoctoaospcommunication.SendFromYoctoToAosp" : {
+        "service_id": 4660,
+        "instances" : {
+            "commonapi.yoctoaospcommunication.SendFromYoctoToAosp": 22137
+        }
+    }
+}

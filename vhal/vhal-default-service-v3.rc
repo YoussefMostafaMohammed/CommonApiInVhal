@@ -1,0 +1,6 @@
+service vendor.vehicle-hal-default /vendor/bin/hw/android.hardware.automotive.vehicle@V3-default-service
+    export VSOMEIP_CONFIGURATION /vendor/etc/vsomeip-android.json
+    export VSOMEIP_APPLICATION_NAME aosp_node
+    class early_hal
+    user vehicle_network
+    group system inet
