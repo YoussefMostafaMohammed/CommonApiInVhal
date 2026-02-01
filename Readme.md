@@ -1,4 +1,4 @@
-** CommonAPI in Android VHAL**
+** CommonAPI in Android VHAL **
 
 ---
 
