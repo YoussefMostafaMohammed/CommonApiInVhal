@@ -1,4 +1,4 @@
-**Comprehensive Analysis: CommonAPI Singleton Duplication in Android VHAL**
+** CommonAPI in Android VHAL**
 
 ---
 
